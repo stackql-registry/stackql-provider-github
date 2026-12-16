@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage github resources using SQL
+description: "Query, deploy and manage the ruleset_history resource in the github repos service using SQL"
 custom_edit_url: null
 image: /img/stackql-github-provider-featured-image.png
 ---
