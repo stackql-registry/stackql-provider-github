@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage github resources using SQL
+description: "Query, deploy and manage the repository_advisories resource in the github security_advisories service using SQL"
 custom_edit_url: null
 image: /img/stackql-github-provider-featured-image.png
 ---

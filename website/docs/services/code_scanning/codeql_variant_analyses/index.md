@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage github resources using SQL
+description: "Query, deploy and manage the codeql_variant_analyses resource in the github code_scanning service using SQL"
 custom_edit_url: null
 image: /img/stackql-github-provider-featured-image.png
 ---
